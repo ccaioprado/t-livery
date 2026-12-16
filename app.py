@@ -21,7 +21,11 @@ def opcoes_menu():
 
     return opcao
 
-
+def procurar_tenis():
+    print('Nessa tela, você encotrará os tênis mais vistos ultimamente')
+    print('Nike Dunk, Número: 41, Cor: Preto com branco', 'Valor: 200R$')
+    print('Adidas Springblade, Número: 39, Cor: Laranja com preto', 'Valor: 500R$')
+    print('Puma Suede, Número: 43, Cor: Preto com branco', 'Valor: 350R$')
 
 
 boas_vindas()
@@ -32,7 +36,7 @@ opcao_escolhida = opcoes_menu()
 
 match opcao_escolhida:
     case "1": 
-        print('Você selecionou a opção "Procurar tênis"')
+        procurar_tenis()
     case "2":
         print('Você selecionou a opção "Visualizar minhas compras"')
     case "3":
