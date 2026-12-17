@@ -22,11 +22,60 @@ def opcoes_menu():
     return opcao
 
 def procurar_tenis():
-    print('Nessa tela, você encotrará os tênis mais vistos ultimamente')
-    print('Nike Dunk, Número: 41, Cor: Preto com branco', 'Valor: 200R$')
-    print('Adidas Springblade, Número: 39, Cor: Laranja com preto', 'Valor: 500R$')
-    print('Puma Suede, Número: 43, Cor: Preto com branco', 'Valor: 350R$')
 
+    tenis_1 = {"nome": "Nike Dunk",
+               "numero" : 41,
+               "cor" : "Preto com branco",
+               "valor" : 200
+            }
+    tenis_2 = {"nome": "Adidas Springblade",
+               "numero" : 39,
+               "cor" : "Laranja",
+               "valor" : 50
+            }
+    tenis_3 = {"nome": "Puma Sueda",
+               "numero" : 43,
+               "cor" : "Preto com branco",
+               "valor" : 350
+            }
+    tenis_4 = {"nome": "Nike Air Max 97",
+               "numero" : 40,
+               "cor" : "Preto com prata",
+               "valor" : 600
+            }
+
+    
+    print(f'''   
+    
+    Tênis: {tenis_1["nome"]}
+    Número: {tenis_1["numero"]}
+    Cor disponível: {tenis_1["cor"]}
+    Valor: {tenis_1["valor"]} R$
+''')
+    
+    print(f'''   
+    
+    Tênis: {tenis_2["nome"]}
+    Número: {tenis_2["numero"]}
+    Cor disponível: {tenis_2["cor"]}
+    Valor: {tenis_2["valor"]} R$
+''')
+    
+    print(f'''   
+    
+    Tênis: {tenis_3["nome"]}
+    Número: {tenis_3["numero"]}
+    Cor disponível: {tenis_3["cor"]}
+    Valor: {tenis_3["valor"]} R$
+''')
+    
+    print(f'''   
+    
+    Tênis: {tenis_4["nome"]}
+    Número: {tenis_4["numero"]}
+    Cor disponível: {tenis_4["cor"]}
+    Valor: {tenis_4["valor"]} R$
+''')
 
 boas_vindas()
 
